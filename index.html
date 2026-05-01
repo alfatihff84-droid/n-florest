@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>N FLOREST | Premium Bouquet</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">N <span>FLOREST</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="admin.html">Admin</a></li>
+                <li class="cart-btn" onclick="toggleCart()">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span id="cart-count">0</span>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>N FLOREST</h1>
+            <div class="line"></div>
+            <p>Elegansi dalam setiap rangkaian bunga segar.</p>
+            <a href="#produk" class="btn-primary">JELAJAHI KOLEKSI</a>
+        </div>
+    </section>
+
+    <section id="produk" class="container">
+        <div id="product-grid" class="product-grid"></div>
+    </section>
+
+    <!-- Modal Keranjang -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Tas Belanja</h3>
+                <span class="close" onclick="toggleCart()">&times;</span>
+            </div>
+            <div id="cart-items" class="cart-body"></div>
+            <div class="modal-footer">
+                <p>Total: <strong id="cart-total">Rp 0</strong></p>
+                <button class="btn-checkout" onclick="checkoutWA()">ORDER VIA WHATSAPP</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
